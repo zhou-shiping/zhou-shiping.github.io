@@ -11,15 +11,14 @@ upcoming = true
 content = "将在SIAM 计算科学与工程会议（CSE27），宾夕法尼亚州匹兹堡报告 **Hyperbolic Machine Learning Moment Closures for the Vlasov–Poisson–BGK Equations**。"
 
 [[news]]
-date = "2026-10-16"
-category = "publication"
-content = "我们的论文 [**Moment-enhanced shallow water equations with an effective wall closure for no-slip bottoms**](https://arxiv.org/abs/2506.14785) 已被 **Journal of Computational Physics 接收**。"
+date = "2026-10-24"
+category = "talk"
+content = "在罗格斯大学（新泽西州新不伦瑞克）举行的 2026 年 SIAM 纽约–新泽西–宾夕法尼亚分会年会（NNP26）上作了题为 **Hyperbolic Machine Learning Moment Closures for the Vlasov–Poisson–BGK Equations** 的报告。"
 
 [[news]]
-date = "2026-10"
-category = "talk"
-upcoming = true
-content = "将在2026 年 SIAM 纽约–新泽西–宾夕法尼亚分会会议（NNP26），罗格斯大学，新泽西州新不伦瑞克报告 **Hyperbolic Machine Learning Moment Closures for the Vlasov–Poisson–BGK Equations**。"
+date = "2026-10-19"
+category = "publication"
+content = "我们的论文 [**Moment-enhanced shallow water equations with an effective wall closure for no-slip bottoms**](https://www.sciencedirect.com/science/article/pii/S0021999126008557) 已在 **Journal of Computational Physics 上线**（Journal Pre-proof）。"
 
 [[news]]
 date = "2026-07"

@@ -11,15 +11,14 @@ upcoming = true
 content = "Hyperbolic Machine Learning Moment Closures for the Vlasov–Poisson–BGK Equations at the SIAM Conference on Computational Science and Engineering (CSE27), Pittsburgh, Pennsylvania."
 
 [[news]]
-date = "2026-10-16"
-category = "publication"
-content = "Our paper, [**Moment-enhanced shallow water equations with an effective wall closure for no-slip bottoms**](https://arxiv.org/abs/2506.14785), has been **accepted for publication in the Journal of Computational Physics**."
+date = "2026-10-24"
+category = "talk"
+content = "Presented **Hyperbolic Machine Learning Moment Closures for the Vlasov–Poisson–BGK Equations** at the 2026 SIAM New York–New Jersey–Pennsylvania Section Conference (NNP26), held at Rutgers University in New Brunswick, New Jersey."
 
 [[news]]
-date = "2026-10"
-category = "talk"
-upcoming = true
-content = "Hyperbolic Machine Learning Moment Closures for the Vlasov–Poisson–BGK Equations at the 2026 SIAM New York–New Jersey–Pennsylvania Section Conference (NNP26), Rutgers University, New Brunswick, New Jersey."
+date = "2026-10-19"
+category = "publication"
+content = "Our paper, [**Moment-enhanced shallow water equations with an effective wall closure for no-slip bottoms**](https://www.sciencedirect.com/science/article/pii/S0021999126008557), is now **available online in the Journal of Computational Physics** (Journal Pre-proof)."
 
 [[news]]
 date = "2026-07"

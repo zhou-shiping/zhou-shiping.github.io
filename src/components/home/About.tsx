@@ -39,7 +39,7 @@ export default function About({ content, title }: AboutProps) {
                             />
                         ),
                         blockquote: ({ children }) => (
-                            <blockquote className="border-l-4 border-accent/50 pl-4 italic my-4 text-neutral-600 dark:text-neutral-500">
+                            <blockquote className="border-l-2 border-accent/60 pl-4 my-6 text-neutral-600 dark:text-neutral-500 [&>p]:mb-2 [&>p:last-child]:mb-0 [&>p+p]:text-sm">
                                 {children}
                             </blockquote>
                         ),
